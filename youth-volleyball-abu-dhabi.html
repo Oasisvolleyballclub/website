@@ -1271,7 +1271,7 @@ applyLang();
 
 <script>
 (function(){
-var URL_ = "";
+var URL_ = "https://volleyball-signup.vercel.app/api/youth-register";
 var f=document.getElementById('ycForm'); if(!f) return;
 var yr=f.school_year, total=document.getElementById('ycTotal'), dayWrap=document.getElementById('dayWrap');
 function plan(){var p=f.querySelector('input[name=plan]:checked');return p?p.value:'';}
@@ -1312,7 +1312,8 @@ f.addEventListener('submit',function(e){
       '\nPhotos: '+fd.get('photo_consent')+' · Terms agreed: Yes';
     window.open('https://wa.me/971501986469?text='+encodeURIComponent(msg),'_blank');done();}
   if(!URL_){fallback();return;}
-  fetch(URL_,{method:'POST',mode:'no-cors',body:data}).then(done).catch(function(){btn.disabled=false;btn.textContent='Submit registration';fallback();});
+  fetch(URL_,{method:'POST',body:data}).then(function(r){return r.json();}).then(function(d){if(d&&d.ok)done();else throw new Error('not saved');})
+    .catch(function(){btn.disabled=false;btn.textContent='Submit registration';fallback();});
 });
 document.getElementById('ycAnother').addEventListener('click',function(){
   ['first_name','last_name','dob','school_year','medical'].forEach(function(n){f[n].value='';});
