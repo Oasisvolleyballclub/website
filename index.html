@@ -128,6 +128,20 @@
      "name": "Private volleyball coaching, per hour (plus gym cost)",
      "price": "500",
      "priceCurrency": "AED"
+    },
+    {
+     "@type": "Offer",
+     "name": "Youth volleyball club U15/U18 at BISAD, twice a week, Term 2 (24 sessions)",
+     "price": "1800",
+     "priceCurrency": "AED",
+     "url": "https://www.oasisvolleyballclub.com/youth-volleyball-abu-dhabi"
+    },
+    {
+     "@type": "Offer",
+     "name": "Youth volleyball club U15/U18 at BISAD, once a week, Term 2 (12 sessions)",
+     "price": "1200",
+     "priceCurrency": "AED",
+     "url": "https://www.oasisvolleyballclub.com/youth-volleyball-abu-dhabi"
     }
    ],
    "knowsLanguage": [
@@ -167,38 +181,6 @@
     },
     {
      "@type": "Question",
-     "name": "How much is women's team training?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Your first session is free. After that it's 100 AED a session, or a package: 6 sessions for 500 AED (valid 6 weeks), 15 for 1,000 AED (valid 3 months) or 30 for 1,600 AED (valid until 15 June). Sessions we cancel stay in your package."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Are there ladies-only games?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, about once a month for 70 AED. Join the Ladies Only WhatsApp group for invites."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do payments and cancellations work?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Pay by Aani or bank transfer. For social games, pay at least 24 hours before the game or you'll move to the waitlist. If you cancel later than 24 hours before, please still pay or find someone to take your spot."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you have volleyball for kids?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. After-school volleyball for boys and girls from Year 1 to Year 13 starts at Al Basma British School in Term 2 (January 2027), through the school's ECA sign-up. For other schools, register your interest and we'll contact you."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "Can men play?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -207,26 +189,26 @@
     },
     {
      "@type": "Question",
+     "name": "How much is women's team training?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your first session is free. After that it's 100 AED a session, or a package: 6 sessions for 500 AED (valid 6 weeks), 15 for 1,000 AED (valid 3 months) or 30 for 1,600 AED (valid until 15 June). Sessions we cancel stay in your package."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you have volleyball for kids?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, at the British International School Abu Dhabi (BISAD). Year 1 to Year 6 can join our after-school ECAs, and Year 7 to Year 13 can join our U15 and U18 youth club on Monday and Wednesday evenings. See kids' volleyball."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What's the cheapest way to play volleyball in Abu Dhabi?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Our social games are 35 AED a game, with no membership. Women's team training is 100 AED a session, or about 53 AED a session with the 30-session package."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you offer private lessons?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes, 500 AED an hour with our coach, plus the cost of the gym."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What should I bring?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Clean indoor sports shoes, sportswear and water. Knee pads are optional. Bring your Emirates ID for Raha International School (digital is fine)."
      }
     }
    ]
@@ -533,6 +515,27 @@ body.chat-open{overflow:hidden}
 
 @media (max-width:600px){.chat-fab{padding:8px}.chat-fab #fabLabel{display:none}}
 body.locked .chat-fab{display:none}
+
+/* Home hub */
+.paths{padding-block:0 72px;margin-top:-24px}
+.path-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.path{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s,border-color .15s}
+.path:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(13,26,92,.12);border-color:var(--aqua)}
+.path img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.path-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.path-who{font:700 .78rem/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--aqua-ink)}
+.path h2{font-size:2.1rem;margin:0}
+.path p{margin:0}
+.path-foot{margin-top:auto!important;padding-top:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.path-go{font-weight:700;color:var(--navy)}
+@media (prefers-color-scheme:dark){.path-go{color:var(--aqua)}}
+.tag.youth{background:#e8e3ff;color:#3b2a8f}
+.sched-note{margin:18px 0 0;font-weight:600}
+.club-strip{align-items:center}
+#partners{overflow-x:clip}
+.trust-coaches{min-width:0}
+.club-strip .coach-pair{margin-inline:auto;width:100%}
+@media (max-width:900px){.path-grid{grid-template-columns:1fr}.paths{margin-top:0}.path img{aspect-ratio:21/9}}
 </style>
 </head>
 <body>
@@ -544,14 +547,14 @@ body.locked .chat-fab{display:none}
       <img class="logo-d" src="logo-white.png" alt="" width="486" height="309" loading="lazy">
     </a>
     <nav aria-label="Main"><ul class="nav-links">
+      <li><a href="social-volleyball-abu-dhabi">Social games</a></li>
+      <li><a href="womens-volleyball-abu-dhabi">Women's team</a></li>
+      <li><a href="kids-volleyball-abu-dhabi">Kids &amp; youth</a></li>
       <li><a href="#schedule">Schedule</a></li>
-      <li><a href="#games">Social games</a></li>
-      <li><a href="#team">Women's team</a></li>
-      <li><a href="#kids">Kids</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <div class="nav-right">
-      <button class="btn yellow sm" type="button" data-join="team">Free trial</button>
+      <button class="btn yellow sm" type="button" data-join="pick">Join us</button>
       <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -559,12 +562,11 @@ body.locked .chat-fab{display:none}
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
     <ul class="wrap">
+      <li><a href="/" aria-current="page">Home</a></li>
+      <li><a href="social-volleyball-abu-dhabi">Social games</a></li>
+      <li><a href="womens-volleyball-abu-dhabi">Women's team</a></li>
+      <li><a href="kids-volleyball-abu-dhabi">Kids &amp; youth</a></li>
       <li><a href="#schedule">Schedule</a></li>
-      <li><a href="#games">Social games</a></li>
-      <li><a href="#team">Women's team</a></li>
-      <li><a href="#kids">Kids &amp; schools</a></li>
-      <li><a href="#partners">Partners</a></li>
-      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -576,7 +578,7 @@ body.locked .chat-fab{display:none}
       <h1>Volleyball for everyone in <span>Abu Dhabi</span></h1>
       <p>Adults and kids, men and women, first-timers to experienced players. Play at our weekly social games or train with our competitive women's team.</p>
       <div class="btns">
-        <button class="btn yellow" type="button" data-join="team">Book a free trial</button>
+        <a class="btn yellow" href="#play">Find your way to play</a>
         <a class="btn line" href="#schedule">See the weekly schedule</a>
       </div>
     </div>
@@ -592,12 +594,44 @@ body.locked .chat-fab{display:none}
     </div>
   </div>
 
+  <section class="paths" id="play" aria-label="Ways to play">
+    <div class="wrap path-grid">
+      <a class="path" href="social-volleyball-abu-dhabi">
+        <img src="ladies.jpg" alt="Players at an Oasis volleyball game in Abu Dhabi" width="1600" height="662" loading="lazy">
+        <div class="path-body">
+          <span class="path-who">Adults 16+ · men &amp; women</span>
+          <h2>Social games</h2>
+          <p>Relaxed mixed games for all levels, Monday and Friday evenings. Come on your own or bring friends.</p>
+          <p class="path-foot"><b>35 AED a game</b><span class="path-go">See social games →</span></p>
+        </div>
+      </a>
+      <a class="path" href="womens-volleyball-abu-dhabi">
+        <img src="team.jpg" alt="Oasis women's team players with their medals" width="1100" height="689" loading="lazy">
+        <div class="path-body">
+          <span class="path-who">Women 18+ · basic skills</span>
+          <h2>Women's team</h2>
+          <p>Train twice a week with a professional coach and play in the UAE National League.</p>
+          <p class="path-foot"><b>First session free</b><span class="path-go">See the women's team →</span></p>
+        </div>
+      </a>
+      <a class="path" href="kids-volleyball-abu-dhabi">
+        <img src="coach_zana.jpg" alt="Coach Zana of Oasis Volleyball Club holding a volleyball" width="720" height="900" loading="lazy" style="object-position:50% 20%">
+        <div class="path-body">
+          <span class="path-who">Year 1 to Year 13 · boys &amp; girls</span>
+          <h2>Kids &amp; youth</h2>
+          <p>After-school ECAs for Year 1 to 6 and a U15 &amp; U18 youth club for Year 7 to 13 at BISAD.</p>
+          <p class="path-foot"><b>Term 2 sign-up open</b><span class="path-go">See kids &amp; youth →</span></p>
+        </div>
+      </a>
+    </div>
+  </section>
+
   <section class="block alt" id="schedule">
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">Every week</p>
         <h2>Weekly schedule</h2>
-        <p class="lede">Four volleyball sessions a week in Abu Dhabi, in Khalidiya and Khalifa City. Tap a venue to open it in Google Maps.</p>
+        <p class="lede">Every week across Abu Dhabi. Tap a venue to open it in Google Maps.</p>
       </div>
       <ul class="sched">
         <li>
@@ -606,6 +640,13 @@ body.locked .chat-fab{display:none}
           <p class="where"><a href="https://www.google.com/maps/search/?api=1&amp;query=International+Community+School+Khalidiya+Abu+Dhabi" target="_blank" rel="noopener">ICS Khalidiya</a></p>
           <p class="fee">35 AED<span>per game</span></p>
           <p class="act"><a class="btn sm" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up</a></p>
+        </li>
+        <li>
+          <p class="day">Mon &amp; Wed<small>5–8 pm</small></p>
+          <p class="what"><b>Youth club, U15 &amp; U18</b><span>Year 7 to Year 13, boys and girls. Starts 4 January</span><br><span class="tag youth">Youth</span></p>
+          <p class="where"><a href="https://www.google.com/maps/search/?api=1&amp;query=British+International+School+Abu+Dhabi" target="_blank" rel="noopener">British International School Abu Dhabi</a></p>
+          <p class="fee">1,200 AED<span>per term, or 1,800 twice a week</span></p>
+          <p class="act"><a class="btn sm" href="youth-volleyball-abu-dhabi">Register</a></p>
         </li>
         <li>
           <p class="day">Tue<small>8–10 pm</small></p>
@@ -636,87 +677,13 @@ body.locked .chat-fab{display:none}
           <p class="act"><a class="btn sm" href="https://chat.whatsapp.com/EtNuUqPx47xL4fgCQy8T78" target="_blank" rel="noopener">Join group</a></p>
         </li>
       </ul>
+      <p class="sched-note">Kids in Year 1 to Year 6? <a href="kids-volleyball-abu-dhabi#bisad-signup">Sign up for our ECAs at BISAD →</a></p>
     </div>
   </section>
 
-  <section class="block" id="games">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="kicker">Just want to play?</p>
-        <h2>Social games</h2>
-        <p class="lede">Drop-in social volleyball in Abu Dhabi. Relaxed, friendly games where teams are balanced on the night. Come on your own or bring friends.</p>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <h3>Mixed social games</h3>
-          <p class="price-line">35<small>AED a game</small></p>
-          <ul class="ticks">
-            <li>Mondays and Fridays, men and women, ages 16+</li>
-            <li>Complete beginners welcome</li>
-            <li>Sign up and pay at least 24 hours before the game</li>
-          </ul>
-          <div class="links"><a class="btn" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a><a class="btn line" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join the WhatsApp group</a></div>
-          <p class="small"><a href="social-volleyball-abu-dhabi">How social games work →</a></p>
-        </article>
-        <article class="card">
-          <h3>Ladies-only games</h3>
-          <p class="price-line">70<small>AED a game</small></p>
-          <ul class="ticks">
-            <li>About once a month, women only</li>
-            <li>All levels and backgrounds, beginners very welcome</li>
-            <li>Photos only with your permission</li>
-          </ul>
-          <div class="links"><a class="btn" href="https://chat.whatsapp.com/EtNuUqPx47xL4fgCQy8T78" target="_blank" rel="noopener">Join the Ladies Only group</a></div>
-        </article>
-      </div>
-      <figure class="wide-photo">
-        <img class="ph" src="ladies.jpg" alt="Women at the Oasis ladies-only volleyball afternoon in Abu Dhabi" width="1600" height="662" loading="lazy">
-        <figcaption class="cap">Our ladies-only volleyball afternoon, October 2026.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="block alt" id="team">
-    <div class="wrap">
-      <div class="two team-top">
-        <div class="stack">
-          <p class="kicker">Competitive</p>
-          <h2>Women's team</h2>
-          <p class="lede">Women's volleyball training in Abu Dhabi, twice a week with a professional coach, and the chance to compete for Oasis. Ages 18+ with basic skills. Your first session is free.</p>
-          <ul class="ticks">
-            <li>Play in the UAE National League, debuting in 2026/27</li>
-            <li>Friendly games and tournaments in Abu Dhabi and Dubai</li>
-            <li>Entry fees covered for at least 4 games a season</li>
-            <li>Season runs September to June, with breaks for Ramadan and UAE holidays</li>
-          </ul>
-          <div class="btns"><button class="btn yellow" type="button" data-join="team">Book your free trial</button><a class="btn line" href="womens-volleyball-abu-dhabi">More on women's volleyball</a></div>
-        </div>
-        <figure class="polaroid team-photo">
-          <img src="team.jpg" alt="Oasis women's team players in club jerseys on the podium with their medals" width="1100" height="689" loading="lazy">
-          <figcaption>Medal day · Open Masters Games 2026</figcaption>
-        </figure>
-      </div>
-
-      <div class="fees">
-        <h3 class="kicker">Training fees</h3>
-        <div class="prices">
-          <div class="price">
-            <h3>Per session</h3>
-            <p class="amt">100<small>AED</small></p>
-            <p class="muted">Pay as you go</p>
-            <p class="per">No commitment</p>
-          </div>
-          <div class="price"><h3>6 sessions</h3><p class="amt">500<small>AED</small></p><p class="muted">Valid for 6 weeks</p><p class="per">About 83 AED a session</p><p class="save">Save 100 AED</p></div>
-          <div class="price"><h3>15 sessions</h3><p class="amt">1,000<small>AED</small></p><p class="muted">Valid for 3 months</p><p class="per">About 67 AED a session</p><p class="save">Save 500 AED</p></div>
-          <div class="price season"><span class="best">Best value</span><h3>30 sessions</h3><p class="amt">1,600<small>AED</small></p><p class="muted">Valid until 15 June</p><p class="per">About 53 AED a session</p><p class="save">Save 1,400 AED</p></div>
-        </div>
-        <div class="fees-foot">
-          <p class="muted small">You only use a session when you come, and sessions we cancel stay in your package. Players wear the club Adidas kit (about 200–300 AED).</p>
-          <button class="btn yellow" type="button" data-join="team">Book your free trial</button>
-        </div>
-      </div>
-
-      <div class="two coach">
+  <section class="block" id="partners">
+    <div class="wrap two club-strip">
+      <div class="trust-coaches">
         <div class="coach-pair">
           <figure class="polaroid tilt-l">
             <img src="coach_zana.jpg" alt="Coach Zana of Oasis Volleyball Club holding a volleyball" width="720" height="900" loading="lazy">
@@ -727,58 +694,23 @@ body.locked .chat-fab{display:none}
             <figcaption>Coach Farhud</figcaption>
           </figure>
         </div>
-        <div class="stack">
-          <p class="kicker">Coaching</p>
-          <h2>Meet your coaches</h2>
-          <p class="lede">Coach Zana and Coach Farhud plan and run our sessions, with drills for every level, from first touches to match tactics.</p>
-          <div class="mini">
-            <h3>Private sessions</h3>
-            <p class="muted">One-to-one or small-group coaching for 500 AED an hour, plus the cost of the gym.</p>
-            <p><button class="btn line sm" type="button" data-join="private">Ask about private sessions</button></p>
-          </div>
-        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="block" id="kids">
-    <div class="wrap">
-      <div class="kids">
-        <div class="stack">
-          <span class="soon">New · Term 2, January 2027</span>
-          <h2>Kids &amp; schools</h2>
-        </div>
-        <div class="stack">
-          <p>Kids' volleyball classes in Abu Dhabi, starting at <b>Al Basma British School</b> in Term 2 for boys and girls from Year 1 to Year 13, with Coach Zana and Coach Farhud. Al Basma families sign up through the school's ECA registration. Other schools coming soon.</p>
-          <p class="btns"><button class="btn yellow" type="button" data-join="kids">Register your interest</button><button class="btn line-light" type="button" data-join="school">For schools</button></p>
-          <p class="small"><a href="kids-volleyball-abu-dhabi" style="color:inherit">More about kids' volleyball →</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt" id="partners">
-    <div class="wrap two">
       <div class="stack">
-        <p class="kicker">Thank you</p>
-        <h2>Our partners</h2>
-        <p class="lede">Brands that have supported our players and events.</p>
+        <p class="kicker">Our club</p>
+        <h2>Coaches &amp; partners</h2>
+        <p class="lede">Coach Zana and Coach Farhud plan and run our sessions, with drills for every level, from first touches to match tactics. We're a community of 250+ players in Abu Dhabi.</p>
+        <p class="muted small" style="margin-top:4px">With thanks to the brands that have supported our players and events:</p>
         <ul class="partners">
           <li>GoodEats Nutrition</li>
           <li>BOLD Hydration</li>
           <li>Organic Shop</li>
         </ul>
-        <p>Want to reach 250+ active players in Abu Dhabi? Ask for our sponsorship proposal.</p>
-        <p><button class="btn line" type="button" data-join="sponsor">Become a partner</button></p>
+        <p class="btns"><button class="btn line sm" type="button" data-join="sponsor">Become a partner</button><button class="btn line sm" type="button" data-join="private">Private sessions</button></p>
       </div>
-      <figure class="partner-photo">
-        <img class="ph" src="partners.jpg" alt="Players collecting partner gifts at the Oasis ladies volleyball afternoon" width="900" height="1045" loading="lazy">
-        <figcaption class="cap">Partner gifts at our ladies-only afternoon.</figcaption>
-      </figure>
     </div>
   </section>
 
-  <section class="block" id="faq">
+  <section class="block alt" id="faq">
     <div class="wrap faq-grid">
       <div class="stack">
         <p class="kicker">Good to know</p>
@@ -792,23 +724,19 @@ body.locked .chat-fab{display:none}
       <div class="faq">
         <details><summary>Where can I play volleyball in Abu Dhabi?</summary><p>At our mixed social games: Monday 8–10 pm at ICS Khalidiya and Friday 9–11 pm at Raha International School, Khalifa City. 35 AED, ages 16+. <a href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up in our app</a>.</p></details>
         <details><summary>Can beginners join?</summary><p>Yes. Complete beginners are welcome at our social games and ladies-only games. The women's team needs basic skills, and your first session is free.</p></details>
-        <details><summary>How much is women's team training?</summary><p>Your first session is free. After that it's 100 AED a session, or a package: 6 sessions for 500 AED (valid 6 weeks), 15 for 1,000 AED (valid 3 months) or 30 for 1,600 AED (valid until 15 June). Sessions we cancel stay in your package.</p></details>
-        <details><summary>Are there ladies-only games?</summary><p>Yes, about once a month for 70 AED. <a href="https://chat.whatsapp.com/EtNuUqPx47xL4fgCQy8T78" target="_blank" rel="noopener">Join the Ladies Only WhatsApp group</a> for invites.</p></details>
-        <details><summary>How do payments and cancellations work?</summary><p>Pay by Aani or bank transfer. For social games, pay at least 24 hours before the game or you'll move to the waitlist. If you cancel later than 24 hours before, please still pay or find someone to take your spot.</p></details>
-        <details><summary>Do you have volleyball for kids?</summary><p>Yes. After-school volleyball for boys and girls from Year 1 to Year 13 starts at Al Basma British School in Term 2 (January 2027), through the school's ECA sign-up. For other schools, register your interest and we'll contact you.</p></details>
         <details><summary>Can men play?</summary><p>Yes. Our Monday and Friday social games are mixed, for men and women aged 16+, and beginners are welcome. Our competitive team is for women only.</p></details>
+        <details><summary>How much is women's team training?</summary><p>Your first session is free. After that it's 100 AED a session, or a package: 6 sessions for 500 AED (valid 6 weeks), 15 for 1,000 AED (valid 3 months) or 30 for 1,600 AED (valid until 15 June). Sessions we cancel stay in your package.</p></details>
+        <details><summary>Do you have volleyball for kids?</summary><p>Yes, at the British International School Abu Dhabi (BISAD). Year 1 to Year 6 can join our after-school ECAs, and Year 7 to Year 13 can join our U15 and U18 <a href="youth-volleyball-abu-dhabi">youth club</a> on Monday and Wednesday evenings. <a href="kids-volleyball-abu-dhabi">See kids' volleyball</a>.</p></details>
         <details><summary>What's the cheapest way to play volleyball in Abu Dhabi?</summary><p>Our social games are 35 AED a game, with no membership. Women's team training is 100 AED a session, or about 53 AED a session with the 30-session package.</p></details>
-        <details><summary>Do you offer private lessons?</summary><p>Yes, 500 AED an hour with our coach, plus the cost of the gym.</p></details>
-        <details><summary>What should I bring?</summary><p>Clean indoor sports shoes, sportswear and water. Knee pads are optional. Bring your Emirates ID for Raha International School (digital is fine).</p></details>
       </div>
     </div>
   </section>
 
   <section class="cta-band">
     <div class="wrap">
-      <h2>Your first session is on us</h2>
-      <p>Try a women's team training for free, or join a social game this week.</p>
-      <div class="btns" style="justify-content:center"><button class="btn yellow" type="button" data-join="team">Book a free trial</button><a class="btn line-light" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a social game</a></div>
+      <h2>See you on court</h2>
+      <p>Book a free women's team session, join a social game this week, or sign your child up for Term 2.</p>
+      <div class="btns" style="justify-content:center"><button class="btn yellow" type="button" data-join="team">Book a free trial</button><a class="btn line-light" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a social game</a><a class="btn line-light" href="kids-volleyball-abu-dhabi">Kids &amp; youth</a></div>
     </div>
   </section>
 </main>
@@ -827,15 +755,13 @@ body.locked .chat-fab{display:none}
     <div>
       <h3>Play</h3>
       <ul>
-        <li><a href="#schedule">Weekly schedule</a></li>
-        <li><a href="#games">Social games</a></li>
-        <li><a href="#team">Women's team</a></li>
-        <li><a href="#kids">Kids &amp; schools</a></li>
-        <li><a href="#partners">Partners</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="womens-volleyball-abu-dhabi">Women's volleyball</a></li>
+        <li><a href="/#schedule">Weekly schedule</a></li>
         <li><a href="social-volleyball-abu-dhabi">Social volleyball</a></li>
+        <li><a href="womens-volleyball-abu-dhabi">Women's volleyball</a></li>
         <li><a href="kids-volleyball-abu-dhabi">Kids' volleyball</a></li>
+        <li><a href="youth-volleyball-abu-dhabi">Youth club U15 &amp; U18</a></li>
+        <li><a href="/#partners">Partners</a></li>
+        <li><a href="/#faq">FAQ</a></li>
       </ul>
     </div>
     <div>
@@ -878,7 +804,7 @@ body.locked .chat-fab{display:none}
           <option value="team">Women's team, free trial</option>
           <option value="social">Mixed social games</option>
           <option value="ladies">Ladies-only games</option>
-          <option value="kids">Kids' programme (coming soon)</option>
+          <option value="kids">Kids &amp; youth (BISAD)</option>
           <option value="school">Volleyball at my school</option>
           <option value="private">Private sessions</option>
           <option value="sponsor">Sponsorship or partnership</option>
@@ -1027,10 +953,10 @@ var KB=[
   en:'<b>Ladies-only games</b> happen about once a month for women of all levels, and beginners are very welcome. They cost 70 AED. To get the invitations, <a href="https://chat.whatsapp.com/EtNuUqPx47xL4fgCQy8T78" target="_blank" rel="noopener">join our Ladies Only WhatsApp group</a>. Photos are only taken with your permission.',
   ar:'<b>مباريات السيدات فقط</b> تقام مرة تقريباً كل شهر للسيدات من جميع المستويات، والمبتدئات مرحب بهن. السعر 70 درهماً. للحصول على الدعوات، <a href="https://chat.whatsapp.com/EtNuUqPx47xL4fgCQy8T78" target="_blank" rel="noopener">انضمي إلى مجموعة السيدات فقط على واتساب</a>. لا يتم التصوير إلا بإذنك.',
   next:['lead','social']},
- {id:'kids',en_l:'Kids & schools',ar_l:'الأطفال والمدارس',p:4,
+ {id:'kids',en_l:'Kids & youth',ar_l:'الأطفال والناشئين',p:4,
   kw:['kid','kids','child','children','son','daughter','school','schools','junior','juniors','youth','academy','boy','boys','girl','girls','طفل','اطفال','أطفال','ابني','ابنتي','بنتي','مدرسه','مدارس','ناشئين','اكاديميه'],
-  en:'Our kids\' volleyball starts at <b>Al Basma British School</b> in Term 2 (January 2027), for boys and girls from Year 1 to Year 13, with Coach Zana and Coach Farhud. Al Basma families sign up through the school\'s ECA registration. For other schools, leave your details and we\'ll contact you when we add more.',
-  ar:'سنبدأ قريباً برامج كرة طائرة <b>للأولاد والبنات من عمر 5 سنوات</b> في مدارس أبوظبي. اترك بياناتك وسيتواصل معك فريقنا عند فتح التسجيل.',
+  en:'We run kids\' volleyball at the <b>British International School Abu Dhabi (BISAD)</b>. <b>Year 1 to Year 6:</b> after-school ECAs on Monday, Wednesday and Friday, with sign-up through ISM Sports on our <a href="kids-volleyball-abu-dhabi">kids page</a>. <b>Year 7 to Year 13:</b> our youth club (U15 and U18) trains Monday and Wednesday evenings from 4 January, 1,800 AED a term twice a week or 1,200 AED once a week. <a href="youth-volleyball-abu-dhabi">Register for the youth club</a>.',
+  ar:'ننظم كرة الطائرة للأطفال في <b>المدرسة البريطانية الدولية في أبوظبي (BISAD)</b>. <b>من الصف الأول إلى السادس:</b> أنشطة بعد المدرسة أيام الاثنين والأربعاء والجمعة، والتسجيل عبر ISM Sports من <a href="kids-volleyball-abu-dhabi">صفحة الأطفال</a>. <b>من الصف السابع إلى الثالث عشر:</b> نادي الناشئين (تحت 15 وتحت 18) يومي الاثنين والأربعاء مساءً ابتداءً من 4 يناير، بسعر 1,800 درهم للفصل مرتين أسبوعياً أو 1,200 درهم مرة أسبوعياً. <a href="youth-volleyball-abu-dhabi">سجّل في نادي الناشئين</a>.',
   next:['lead']},
  {id:'private',en_l:'Private sessions',ar_l:'الحصص الخاصة',p:2,
   kw:['private','one on one','1 on 1','1:1','personal','lesson','lessons','individual','خاص','خاصه','دروس','درس','فردي'],
@@ -1281,13 +1207,13 @@ applyLang();
     team:['Free trial','Book your free trial',"Tell us a little about you. We'll confirm your session on WhatsApp."],
     social:['Social games','Join a social game','Sign-ups happen in our app, but we are happy to answer questions first.'],
     ladies:['Ladies-only games','Ladies-only games',"We'll add you to the invite list for the next game."],
-    kids:['Kids & schools','Register your interest',"We'll contact you as soon as kids' sign-ups open."],
+    kids:['Kids & youth','Kids & youth volleyball',"Tell us your child's age and we'll send you the right sign-up link."],
     school:['Kids & schools','Volleyball at your school',"Tell us about your school and we'll get in touch."],
     private:['Private sessions','Ask about private sessions',"Tell us what you'd like to work on and when suits you."],
     sponsor:['Partners','Become a partner',"Tell us about your brand and we'll send our sponsorship proposal."],
     other:['Contact','Get in touch',"Tell us what you're looking for."]
   };
-  var LABEL={team:"Women's team free trial",social:'Mixed social games',ladies:'Ladies-only games',kids:"Kids' programme",school:'Volleyball at my school',private:'Private sessions',sponsor:'Sponsorship / partnership',other:'Something else'};
+  var LABEL={team:"Women's team free trial",social:'Mixed social games',ladies:'Ladies-only games',kids:'Kids & youth',school:'Volleyball at my school',private:'Private sessions',sponsor:'Sponsorship / partnership',other:'Something else'};
   function sync(){
     var v=what.value,c=COPY[v]||COPY.other;
     $('joinKicker').textContent=c[0];$('joinTitle').textContent=c[1];$('joinIntro').textContent=c[2];
@@ -1303,7 +1229,8 @@ applyLang();
   function openJoin(kind){
     lastFocus=document.activeElement;
     if(kind&&COPY[kind])what.value=kind;
-    sync();form.hidden=false;done.hidden=true;$('joinErr').hidden=true;
+    sync();
+    if(kind==='pick'){$('joinKicker').textContent='Join us';$('joinTitle').textContent='How would you like to play?';$('joinIntro').textContent="Choose what you're interested in and we'll reply on WhatsApp.";}form.hidden=false;done.hidden=true;$('joinErr').hidden=true;
     modal.hidden=false;document.body.classList.add('locked');setMenu(false);
     setTimeout(function(){$('jName').focus();},30);
   }
