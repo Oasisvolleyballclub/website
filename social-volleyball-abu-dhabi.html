@@ -457,6 +457,14 @@ body.chat-open{overflow:hidden}
 
 @media (max-width:600px){.chat-fab{padding:8px}.chat-fab #fabLabel{display:none}}
 body.locked .chat-fab{display:none}
+.foot-ar{margin-top:14px;font-size:.9rem;line-height:1.6;opacity:.75;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+.hero-stack.one{grid-template-columns:1fr;max-width:400px}
+@media (max-width:900px){.hero-stack.one{max-width:320px}}
+.steps3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:st}
+.steps3 li{counter-increment:st;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 20px 20px 64px;position:relative;display:grid;gap:4px}
+.steps3 li::before{content:counter(st);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps3 b{font-size:1.05rem}.steps3 span{color:var(--muted)}
+@media (max-width:760px){.steps3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -471,7 +479,6 @@ body.locked .chat-fab{display:none}
       <li><a href="social-volleyball-abu-dhabi" aria-current="page">Social games</a></li>
       <li><a href="womens-volleyball-abu-dhabi">Women's team</a></li>
       <li><a href="kids-volleyball-abu-dhabi">Kids &amp; youth</a></li>
-      <li><a href="/#schedule">Schedule</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <div class="nav-right">
@@ -487,7 +494,6 @@ body.locked .chat-fab{display:none}
       <li><a href="social-volleyball-abu-dhabi" aria-current="page">Social games</a></li>
       <li><a href="womens-volleyball-abu-dhabi">Women's team</a></li>
       <li><a href="kids-volleyball-abu-dhabi">Kids &amp; youth</a></li>
-      <li><a href="/#schedule">Schedule</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -501,15 +507,11 @@ body.locked .chat-fab{display:none}
       <p>Pickup volleyball games for men and women, every Monday in Khalidiya and every Friday in Khalifa City. All levels welcome, come on your own or with friends. 35 AED a game.</p>
       <div class="btns">
         <a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a>
-        <a class="btn line" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join the WhatsApp group</a>
+        <a class="btn line" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join our WhatsApp group</a>
       </div>
     </div>
-    <div class="hero-stack">
+    <div class="hero-stack one">
       <figure class="polaroid hero-a">
-        <img src="training.jpg" alt="A player attacking at the net at an Oasis volleyball game in Abu Dhabi" width="720" height="900" fetchpriority="high">
-        <figcaption>Game night</figcaption>
-      </figure>
-      <figure class="polaroid hero-b">
         <img src="set.jpg" alt="A player setting the ball at Oasis volleyball in Abu Dhabi" width="720" height="900">
         <figcaption>All levels</figcaption>
       </figure>
@@ -521,7 +523,7 @@ body.locked .chat-fab{display:none}
       <div class="sec-head">
         <p class="kicker">Every week</p>
         <h2>When and where</h2>
-        <p class="lede">Two indoor games a week. Tap a venue to open it in Google Maps.</p>
+        
       </div>
       <ul class="sched">
         <li>
@@ -555,24 +557,15 @@ body.locked .chat-fab{display:none}
         <p class="kicker">How it works</p>
         <h2>Your first game</h2>
       </div>
-      <div class="cards">
-        <article class="card">
-          <h3>1. Sign up</h3>
-          <p class="muted">Pick your game in our app and see who's playing. Pay at least 24 hours before, or you'll move to the waitlist.</p>
-          <div class="links"><a class="btn" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Open the app</a></div>
-        </article>
-        <article class="card">
-          <h3>2. Turn up and play</h3>
-          <p class="muted">Bring indoor shoes and water. Teams are balanced on the night, so beginners and experienced players all get a good game.</p>
-          <div class="links"><a class="btn line" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Get game announcements</a></div>
-        </article>
-      </div>
+      <ol class="steps3">
+        <li><b>Sign up in the app</b><span>Pay at least 24 hours before the game.</span></li>
+        <li><b>Bring indoor shoes and water</b><span>Teams are balanced on the night.</span></li>
+        <li><b>Play</b><span>Beginners are welcome.</span></li>
+      </ol>
+      <div class="btns" style="margin-top:28px"><a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a><a class="btn line" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join our WhatsApp group for game updates</a></div>
       <figure class="wide-photo">
         <img class="ph" src="ladies.jpg" alt="Players at an Oasis social volleyball afternoon in Abu Dhabi" width="1600" height="662" loading="lazy">
-        <figcaption class="cap">Our ladies-only volleyball afternoon, October 2026.</figcaption>
       </figure>
-      <p class="lede">Want to train and compete? See our <a href="womens-volleyball-abu-dhabi">women's volleyball team</a>.</p>
-      <p class="lede" lang="ar" dir="rtl" style="margin-top:28px;font-family:'IBM Plex Sans Arabic',sans-serif">كرة الطائرة في أبوظبي: مباريات اجتماعية مختلطة كل اثنين في الخالدية وكل جمعة في مدينة خليفة، 35 درهماً للمباراة، لجميع المستويات من عمر 16 عاماً.</p>
     </div>
   </section>
 
@@ -591,7 +584,7 @@ body.locked .chat-fab{display:none}
     <div class="wrap">
       <h2>See you on court</h2>
       <p>Grab a spot at Monday's or Friday's game.</p>
-      <div class="btns" style="justify-content:center"><a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a><a class="btn line-light" href="/">See everything at Oasis</a></div>
+      <div class="btns" style="justify-content:center"><a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a><a class="btn line-light" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join our WhatsApp group</a></div>
     </div>
   </section>
 </main>
@@ -601,6 +594,7 @@ body.locked .chat-fab{display:none}
     <div class="foot-brand">
       <img src="logo-white.png" alt="Oasis Volleyball Club" width="486" height="309" loading="lazy">
       <p>Volleyball for adults and kids in Abu Dhabi. Social games, a competitive women's team and after-school programmes.</p>
+      <p class="foot-ar" lang="ar" dir="rtl">كرة الطائرة في أبوظبي: مباريات اجتماعية مختلطة كل اثنين في الخالدية وكل جمعة في مدينة خليفة، 35 درهماً للمباراة، لجميع المستويات من عمر 16 عاماً.</p>
       <div class="socials">
         <a href="https://www.instagram.com/oasisvolleyballclub/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
         <a href="https://www.tiktok.com/@oasisvolleyballclub" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3a7.2 7.2 0 0 1-3.8-1.2v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.1a2.6 2.6 0 1 0 1.8 2.4V3h2.8z"/></svg></a>
@@ -610,7 +604,6 @@ body.locked .chat-fab{display:none}
     <div>
       <h3>Play</h3>
       <ul>
-        <li><a href="/#schedule">Weekly schedule</a></li>
         <li><a href="social-volleyball-abu-dhabi">Social volleyball</a></li>
         <li><a href="womens-volleyball-abu-dhabi">Women's volleyball</a></li>
         <li><a href="kids-volleyball-abu-dhabi">Kids' volleyball</a></li>
@@ -810,8 +803,8 @@ var KB=[
   next:['lead','social']},
  {id:'kids',en_l:'Kids & youth',ar_l:'الأطفال والناشئين',p:4,
   kw:['kid','kids','child','children','son','daughter','school','schools','junior','juniors','youth','academy','boy','boys','girl','girls','طفل','اطفال','أطفال','ابني','ابنتي','بنتي','مدرسه','مدارس','ناشئين','اكاديميه'],
-  en:'We run kids\' volleyball at the <b>British International School Abu Dhabi (BISAD)</b>. <b>Year 1 to Year 6:</b> after-school ECAs on Monday, Wednesday and Friday, with sign-up through ISM Sports on our <a href="kids-volleyball-abu-dhabi">kids page</a>. <b>Year 7 to Year 13:</b> our youth club (U15 and U18) trains Monday and Wednesday evenings from 4 January, 1,800 AED a term twice a week or 1,200 AED once a week. <a href="youth-volleyball-abu-dhabi">Register for the youth club</a>.',
-  ar:'ننظم كرة الطائرة للأطفال في <b>المدرسة البريطانية الدولية في أبوظبي (BISAD)</b>. <b>من الصف الأول إلى السادس:</b> أنشطة بعد المدرسة أيام الاثنين والأربعاء والجمعة، والتسجيل عبر ISM Sports من <a href="kids-volleyball-abu-dhabi">صفحة الأطفال</a>. <b>من الصف السابع إلى الثالث عشر:</b> نادي الناشئين (تحت 15 وتحت 18) يومي الاثنين والأربعاء مساءً ابتداءً من 4 يناير، بسعر 1,800 درهم للفصل مرتين أسبوعياً أو 1,200 درهم مرة أسبوعياً. <a href="youth-volleyball-abu-dhabi">سجّل في نادي الناشئين</a>.',
+  en:'We run kids\' volleyball at the <b>British International School Abu Dhabi (BISAD)</b>. <b>BISAD students, Year 1 to Year 6:</b> after-school ECAs on Monday, Wednesday and Friday, with sign-up through ISM Sports on our <a href="kids-volleyball-abu-dhabi">kids page</a>. <b>Year 7 to Year 13, any school:</b> our youth club (U15 and U18) is open to students from every school and trains at BISAD on Monday and Wednesday evenings from 4 January, 1,800 AED a term twice a week or 1,200 AED once a week. <a href="youth-volleyball-abu-dhabi">Register for the youth club</a>.',
+  ar:'ننظم كرة الطائرة للأطفال في <b>المدرسة البريطانية الدولية في أبوظبي (BISAD)</b>. <b>من الصف الأول إلى السادس:</b> أنشطة بعد المدرسة أيام الاثنين والأربعاء والجمعة، والتسجيل عبر ISM Sports من <a href="kids-volleyball-abu-dhabi">صفحة الأطفال</a>. <b>من الصف السابع إلى الثالث عشر، من أي مدرسة:</b> نادي الناشئين (تحت 15 وتحت 18) مفتوح لطلاب جميع المدارس يومي الاثنين والأربعاء مساءً ابتداءً من 4 يناير، بسعر 1,800 درهم للفصل مرتين أسبوعياً أو 1,200 درهم مرة أسبوعياً. <a href="youth-volleyball-abu-dhabi">سجّل في نادي الناشئين</a>.',
   next:['lead']},
  {id:'private',en_l:'Private sessions',ar_l:'الحصص الخاصة',p:2,
   kw:['private','one on one','1 on 1','1:1','personal','lesson','lessons','individual','خاص','خاصه','دروس','درس','فردي'],
