@@ -557,6 +557,14 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .yc-done{background:var(--surface);border:2px solid var(--aqua);border-radius:16px;padding:28px;display:grid;gap:14px}
 @media (max-width:760px){.yc-facts,.yc-groups,.yc-prices{grid-template-columns:1fr}.yc-form{padding:20px}}
+
+/* Photos and wider intro text */
+.photo-band{padding:4px 0 12px}
+.photo-band img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:16px}
+@media (max-width:700px){.photo-band img{aspect-ratio:4/3;border-radius:12px}}
+.club-photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 60%;border-radius:14px;margin-bottom:28px}
+.h2-sub{max-width:72ch!important}
+.hero .intro p{max-width:72ch!important}
 </style>
 </head>
 <body>
@@ -602,6 +610,10 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
       </div>
     </div>
   </div>
+
+  <section class="photo-band" aria-label="Photo">
+    <div class="wrap"><img src="hall.jpg" alt="Volleyball games on several courts in an Abu Dhabi sports hall" width="1800" height="1408" style="object-position:center 62%" fetchpriority="high"></div>
+  </section>
 
   <section class="block alt" id="schedule">
     <div class="wrap">
