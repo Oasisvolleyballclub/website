@@ -490,6 +490,29 @@ body.locked .chat-fab{display:none}
 .eca-grid .su-card:hover{background:var(--surface);border-color:var(--navy)}
 .schools-line{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.schools-line p{margin:0;font-size:1.1rem}
 @media (max-width:760px){.yb-grid,.eca-grid{grid-template-columns:1fr}.youth-band{padding-block:56px}}
+
+/* Calm style: display font only for the main headline */
+h2,h3{font-family:var(--body)!important;text-transform:none!important;letter-spacing:-.02em!important;font-weight:700!important;line-height:1.15!important}
+section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!important}
+.hero h1,.hero2 h1{font-size:clamp(2.6rem,6vw,4.6rem)!important}
+.kicker{font:500 .95rem/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
+.soon{background:none!important;padding:0!important;color:var(--muted)!important;font:500 1rem/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
+.yb-kick,.su-kick{font:500 1rem/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
+.polaroid::before{display:none!important}
+.polaroid figcaption{display:none!important}
+.polaroid img{border-radius:14px}
+.hero.solo{grid-template-columns:1fr!important;justify-items:center;text-align:center;padding-block:96px 72px!important}
+.hero.solo .intro{justify-items:center}
+.hero.solo .intro p{margin-inline:auto}
+.hero.solo .btns{justify-content:center}
+.coaches-row{display:flex;gap:28px;margin-top:6px;flex-wrap:wrap}
+.coach-av{display:flex;align-items:center;gap:14px}
+.coach-av img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 16%;background:var(--surface)}
+.coach-av b{display:block;font-size:1.05rem}.coach-av span{color:var(--muted);font-size:.95rem}
+.text-link{color:var(--fg);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;font-weight:600}
+.text-link:hover{text-decoration-thickness:2px}
+@media (max-width:900px){.hero.solo{padding-block:56px 44px!important}}
+@media (max-width:600px){.chat-fab{padding:5px!important;right:14px!important;bottom:14px!important}.chat-fab .av{width:34px!important;height:34px!important;font-size:.95rem!important}}
 </style>
 </head>
 <body>
@@ -525,21 +548,15 @@ body.locked .chat-fab{display:none}
 </header>
 
 <main id="top">
-  <div class="wrap hero">
+  <div class="wrap hero solo">
     <div class="intro">
       <p class="kicker"><span class="soon">Term 2 registration open</span></p>
       <h1>Kids' volleyball in <span>Abu Dhabi</span></h1>
       <p>A U15 and U18 youth club open to students from any school, training at the British International School Abu Dhabi. Plus after-school ECAs for BISAD students in Year 1 to Year 6.</p>
       <div class="btns">
         <a class="btn yellow" href="youth-volleyball-abu-dhabi#register">Register for the youth club</a>
-        <a class="btn line" href="#bisad-signup">BISAD ECA sign-up</a>
+        <a class="text-link" href="#bisad-signup" style="align-self:center">BISAD ECA sign-up ↓</a>
       </div>
-    </div>
-    <div class="hero-stack one">
-      <figure class="polaroid hero-a">
-        <img src="coach_zana.jpg" alt="Coach Zana of Oasis Volleyball Club holding a volleyball" width="720" height="900" fetchpriority="high">
-        <figcaption>Coach Zana</figcaption>
-      </figure>
     </div>
   </div>
 
@@ -553,7 +570,7 @@ body.locked .chat-fab{display:none}
         <div class="yb-card"><h3>U18</h3><p>About Year 10 to Year 13</p><p class="yb-time">Mon &amp; Wed · 6:30–8:00 pm</p></div>
         <div class="yb-card yb-price"><h3>Term fee</h3><p><b>1,800 AED</b> twice a week</p><p><b>1,200 AED</b> once a week</p></div>
       </div>
-      <p class="btns" style="margin-top:26px"><a class="btn yellow" href="youth-volleyball-abu-dhabi#register">Register now</a><a class="btn line-light" href="youth-volleyball-abu-dhabi">Full details</a></p>
+      <p class="btns" style="margin-top:26px"><a class="btn yellow" href="youth-volleyball-abu-dhabi#register">Register now</a></p>
     </div>
   </section>
 
@@ -587,7 +604,7 @@ body.locked .chat-fab{display:none}
   <section class="block alt" id="schools" style="padding-block:40px">
     <div class="wrap schools-line">
       <p><b>Want volleyball at your school?</b> We run after-school programmes with professional coaching.</p>
-      <button class="btn line" type="button" data-join="school">Talk to us</button>
+      <button class="text-link" style="background:none;border:none;padding:0;font:inherit;font-weight:600;cursor:pointer" type="button" data-join="school">Talk to us →</button>
     </div>
   </section>
 
@@ -595,8 +612,8 @@ body.locked .chat-fab{display:none}
     <div class="wrap faq-grid">
       <div class="stack"><p class="kicker">Good to know</p><h2>Questions</h2><div class="ask">
           <h3>Still have a question?</h3>
-          <p class="muted small">Ask Noor, our assistant, in English or Arabic, or message us on WhatsApp.</p>
-          <p class="btns"><button class="btn sm" type="button" data-chat="">Ask Noor</button><a class="btn line sm" href="https://wa.me/971501986469" target="_blank" rel="noopener">WhatsApp us</a></p>
+          <p class="muted small">Message us on WhatsApp and we'll get back to you.</p>
+          <p class="btns"><a class="btn sm" href="https://wa.me/971501986469" target="_blank" rel="noopener">WhatsApp us</a></p>
         </div></div>
       <div class="faq">
         <details><summary>Is there volleyball for kids in Abu Dhabi?</summary><p>Yes. Our U15 and U18 youth club for Year 7 to Year 13 is open to students from any school and trains at the British International School Abu Dhabi (BISAD). We also run after-school ECAs for BISAD students in Year 1 to Year 6.</p></details>

@@ -465,6 +465,29 @@ body.locked .chat-fab{display:none}
 .steps3 li::before{content:counter(st);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
 .steps3 b{font-size:1.05rem}.steps3 span{color:var(--muted)}
 @media (max-width:760px){.steps3{grid-template-columns:1fr}}
+
+/* Calm style: display font only for the main headline */
+h2,h3{font-family:var(--body)!important;text-transform:none!important;letter-spacing:-.02em!important;font-weight:700!important;line-height:1.15!important}
+section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!important}
+.hero h1,.hero2 h1{font-size:clamp(2.6rem,6vw,4.6rem)!important}
+.kicker{font:500 .95rem/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
+.soon{background:none!important;padding:0!important;color:var(--muted)!important;font:500 1rem/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
+.yb-kick,.su-kick{font:500 1rem/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
+.polaroid::before{display:none!important}
+.polaroid figcaption{display:none!important}
+.polaroid img{border-radius:14px}
+.hero.solo{grid-template-columns:1fr!important;justify-items:center;text-align:center;padding-block:96px 72px!important}
+.hero.solo .intro{justify-items:center}
+.hero.solo .intro p{margin-inline:auto}
+.hero.solo .btns{justify-content:center}
+.coaches-row{display:flex;gap:28px;margin-top:6px;flex-wrap:wrap}
+.coach-av{display:flex;align-items:center;gap:14px}
+.coach-av img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 16%;background:var(--surface)}
+.coach-av b{display:block;font-size:1.05rem}.coach-av span{color:var(--muted);font-size:.95rem}
+.text-link{color:var(--fg);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;font-weight:600}
+.text-link:hover{text-decoration-thickness:2px}
+@media (max-width:900px){.hero.solo{padding-block:56px 44px!important}}
+@media (max-width:600px){.chat-fab{padding:5px!important;right:14px!important;bottom:14px!important}.chat-fab .av{width:34px!important;height:34px!important;font-size:.95rem!important}}
 </style>
 </head>
 <body>
@@ -500,21 +523,14 @@ body.locked .chat-fab{display:none}
 </header>
 
 <main id="top">
-  <div class="wrap hero">
+  <div class="wrap hero solo">
     <div class="intro">
       <p class="kicker">Drop-in volleyball</p>
       <h1>Social volleyball in <span>Abu Dhabi</span></h1>
       <p>Pickup volleyball games for men and women, every Monday in Khalidiya and every Friday in Khalifa City. All levels welcome, come on your own or with friends. 35 AED a game.</p>
       <div class="btns">
         <a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a>
-        <a class="btn line" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join our WhatsApp group</a>
       </div>
-    </div>
-    <div class="hero-stack one">
-      <figure class="polaroid hero-a">
-        <img src="set.jpg" alt="A player setting the ball at Oasis volleyball in Abu Dhabi" width="720" height="900">
-        <figcaption>All levels</figcaption>
-      </figure>
     </div>
   </div>
 
@@ -573,8 +589,8 @@ body.locked .chat-fab{display:none}
     <div class="wrap faq-grid">
       <div class="stack"><p class="kicker">Good to know</p><h2>Questions</h2><div class="ask">
           <h3>Still have a question?</h3>
-          <p class="muted small">Ask Noor, our assistant, in English or Arabic, or message us on WhatsApp.</p>
-          <p class="btns"><button class="btn sm" type="button" data-chat="">Ask Noor</button><a class="btn line sm" href="https://wa.me/971501986469" target="_blank" rel="noopener">WhatsApp us</a></p>
+          <p class="muted small">Message us on WhatsApp and we'll get back to you.</p>
+          <p class="btns"><a class="btn sm" href="https://wa.me/971501986469" target="_blank" rel="noopener">WhatsApp us</a></p>
         </div></div>
       <div class="faq"><details><summary>Where can I play volleyball in Abu Dhabi?</summary><p>Join our mixed social games: Mondays 8–10 pm at ICS Khalidiya and Fridays 9–11 pm at Raha International School, Khalifa City. It's 35 AED a game for men and women aged 16+.</p></details><details><summary>Is there volleyball in Khalifa City?</summary><p>Yes. Our social games run every Friday 9–11 pm at Raha International School, Khalifa City Campus. Men and women aged 16+, all levels, 35 AED a game.</p></details><details><summary>Can men play?</summary><p>Yes. Our social games are mixed, for men and women aged 16+. Beginners are welcome.</p></details><details><summary>Can I play volleyball in Abu Dhabi as a beginner?</summary><p>Yes. Complete beginners are welcome at our social games. Teams are balanced on the night, so everyone gets a good game.</p></details><details><summary>Can I come on my own?</summary><p>Yes, most people do. Sign up on your own and you'll be put into a team on the night. You can also bring friends.</p></details><details><summary>How do I sign up for a game?</summary><p>Sign up and pay in our app at least 24 hours before the game: <a href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">volleyball-signup.vercel.app</a>. If you don't pay in time, you move to the waitlist.</p></details><details><summary>What if I need to cancel?</summary><p>Cancel at least 24 hours before the game. If you cancel later, please still pay or find someone to take your spot.</p></details><details><summary>What should I bring?</summary><p>Clean indoor sports shoes, sportswear and water. Knee pads are optional. Bring your Emirates ID for Raha International School (digital is fine).</p></details></div>
     </div>
@@ -584,7 +600,7 @@ body.locked .chat-fab{display:none}
     <div class="wrap">
       <h2>See you on court</h2>
       <p>Grab a spot at Monday's or Friday's game.</p>
-      <div class="btns" style="justify-content:center"><a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a><a class="btn line-light" href="https://chat.whatsapp.com/GD7I8r3fnTNLAEN6s6q2b7" target="_blank" rel="noopener">Join our WhatsApp group</a></div>
+      <div class="btns" style="justify-content:center"><a class="btn yellow" href="https://volleyball-signup.vercel.app" target="_blank" rel="noopener">Sign up for a game</a></div>
     </div>
   </section>
 </main>
