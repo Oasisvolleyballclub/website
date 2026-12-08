@@ -482,6 +482,18 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 .hero .intro p{max-width:72ch!important}
 
 #joinKicker{display:none}
+
+/* Consistent list markers, WhatsApp icons */
+.yc-steps,.ticks{display:grid!important;gap:12px!important}
+.yc-steps li,.ticks li{margin:0!important;line-height:1.5}
+.yc-steps li,.ticks li{padding-left:36px!important;min-height:24px}
+.yc-steps li::before,.ticks li::before{width:24px!important;height:24px!important;top:.1em!important;left:0!important}
+.yc-steps li::before{font-size:.8rem}
+.ticks li::before{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.5l2.3 2.3L11.5 6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat!important}
+@media (prefers-color-scheme:dark){.yc-steps li::before,.ticks li::before{background-color:var(--aqua)!important;color:#06123f}}
+.wa-ico{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;margin-right:.4em}
+.btn .wa-ico{margin-right:.45em}
+.btn:has(.wa-ico){display:inline-flex;align-items:center}
 </style>
 </head>
 <body>
@@ -604,7 +616,7 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
         <div class="ask">
           <h3>Still have a question?</h3>
           <p class="muted small">Message us on WhatsApp and we'll get back to you.</p>
-          <p class="btns"><a class="btn sm" href="https://wa.me/971501986469" target="_blank" rel="noopener">WhatsApp us</a></p>
+          <p class="btns"><a class="btn sm" href="https://wa.me/971501986469" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.3-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.3 3.6.5.2 1 .4 1.5.5.6.2 1.2.1 1.7-.1.5-.3.9-.7 1.1-1.2.1-.3.1-.6 0-.9-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp us</a></p>
         </div>
       </div>
       <div class="faq"><details><summary>Where can women play volleyball in Abu Dhabi?</summary><p>Oasis Volleyball Club runs women's team training on Tuesdays 8–10 pm at The Sports Hub, Khalidiya and Thursdays 8–10 pm at British International School Abu Dhabi, plus ladies-only games about once a month and mixed social games on Mondays and Fridays.</p></details><details><summary>Is there a ladies-only volleyball group in Abu Dhabi?</summary><p>Yes. Our ladies-only games run about once a month for 70 AED, for women of all levels and backgrounds. Invites go out in our Ladies Only WhatsApp group, and photos are only taken with your permission.</p></details><details><summary>Can I join the women's volleyball team as a beginner?</summary><p>The women's team is for ages 18+ with basic skills. If you are new to volleyball, start with our ladies-only or mixed social games, where complete beginners are welcome, and move up when you are ready.</p></details><details><summary>How much does women's volleyball training cost?</summary><p>Your first session is free. After that it's 100 AED a session, or a package: 6 sessions for 500 AED (valid 6 weeks), 15 for 1,000 AED (valid 3 months) or 30 for 1,600 AED (valid until 15 June). Sessions we cancel stay in your package.</p></details><details><summary>Does the women's team play in a league?</summary><p>Yes. The Oasis women's team plays in the UAE National League from the 2026/27 season, plus friendly games and tournaments in Abu Dhabi and Dubai. Entry fees are covered for at least 4 games a season.</p></details><details><summary>What should I bring to my first session?</summary><p>Clean indoor sports shoes, sportswear and water. Knee pads are optional.</p></details><details><summary>Do you offer private volleyball lessons?</summary><p>Yes. One-to-one or small-group coaching with our coach is 500 AED an hour, plus the cost of the gym.</p></details>
@@ -655,7 +667,7 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
     <div>
       <h3>Contact</h3>
       <ul>
-        <li><a href="https://wa.me/971501986469" target="_blank" rel="noopener">WhatsApp +971 50 198 6469</a></li>
+        <li><a href="https://wa.me/971501986469" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.3-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.3 3.6.5.2 1 .4 1.5.5.6.2 1.2.1 1.7-.1.5-.3.9-.7 1.1-1.2.1-.3.1-.6 0-.9-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp +971 50 198 6469</a></li>
         <li><span id="email">info@oasisvolleyballclub.com</span><button class="copy" id="copyEmail" type="button">Copy</button></li>
         <li><a href="https://www.instagram.com/oasisvolleyballclub/" target="_blank" rel="noopener">Instagram @oasisvolleyballclub</a></li>
         <li><a href="https://www.tiktok.com/@oasisvolleyballclub" target="_blank" rel="noopener">TikTok @oasisvolleyballclub</a></li>
@@ -721,7 +733,7 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
     <div class="done" id="joinDone" hidden>
       <p><b>Almost done.</b> WhatsApp should have opened with your message. Just press send. If it didn't open, use the button below.</p>
       <pre id="joinMsg"></pre>
-      <p class="btns"><a class="btn yellow" id="joinWa" href="https://wa.me/971501986469" target="_blank" rel="noopener">Open WhatsApp</a><button class="btn line" type="button" id="joinCopy">Copy message</button></p>
+      <p class="btns"><a class="btn yellow" id="joinWa" href="https://wa.me/971501986469" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.3-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1.9.4 1.8 1 2.6 1.1 1.6 2.5 2.9 4.3 3.6.5.2 1 .4 1.5.5.6.2 1.2.1 1.7-.1.5-.3.9-.7 1.1-1.2.1-.3.1-.6 0-.9-.1-.1-.3-.2-.5-.3z"/></svg>Open WhatsApp</a><button class="btn line" type="button" id="joinCopy">Copy message</button></p>
     </div>
   </div>
 </div>
