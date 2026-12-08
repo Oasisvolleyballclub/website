@@ -615,6 +615,17 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 .club-photo{aspect-ratio:5/4!important}
 .coach-av img{width:132px!important;height:132px!important;object-position:center!important}
 .coaches-row{gap:36px!important}
+
+/* Reviews */
+#reviews h2{margin:0 0 28px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.rev{margin:0;padding:4px 32px 0;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.rev:first-child{padding-left:0;border-left:none}.rev:last-child{padding-right:0}
+.rev-stars{margin:0;color:var(--ball);letter-spacing:2px;font-size:1.05rem}
+.rev blockquote{margin:0;font-size:1.15rem;line-height:1.5;color:var(--fg)}
+.rev figcaption{color:var(--muted);font-weight:600;margin-top:auto}
+.rev-more{margin-top:28px}
+@media (max-width:900px){.rev-grid{grid-template-columns:1fr}.rev,.rev:first-child{padding:22px 0;border-left:none;border-top:1px solid var(--line)}.rev:first-child{border-top:none;padding-top:0}}
 </style>
 </head>
 <body>
@@ -675,11 +686,21 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
           <div class="coach-av"><img src="coach_farhud_face.jpg" alt="Coach Farhud of Oasis Volleyball Club" width="360" height="360" loading="lazy"><div><b>Coach Farhud</b><span>Coach</span></div></div>
         </div>
         <p class="muted" style="margin-top:10px">Thank you to our partners GoodEats Nutrition, BOLD Hydration and Organic Shop.</p>
-        <p style="margin-top:6px"><a class="text-link" href="https://share.google/XoTlJKyEZHw8YatK3" target="_blank" rel="noopener">Read our Google reviews →</a></p>
       </div>
     </div>
   </section>
 
+  <section class="block" id="reviews">
+    <div class="wrap">
+      <h2>What our players say</h2>
+      <div class="rev-grid">
+        <figure class="rev"><p class="rev-stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>“Oasis club has such a supportive and friendly group of people! Love their energy and vibes.”</blockquote><figcaption>Joud A.</figcaption></figure>
+        <figure class="rev"><p class="rev-stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>“Amazing team, professionalism 10/10 and guidance!”</blockquote><figcaption>Judith R.</figcaption></figure>
+        <figure class="rev"><p class="rev-stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>“Such wonderful people. Having lots of fun enjoying learning. Playing volleyball with you guys is always fun 🤩”</blockquote><figcaption>Midhun J.</figcaption></figure>
+      </div>
+      <p class="rev-more"><a class="text-link" href="https://share.google/XoTlJKyEZHw8YatK3" target="_blank" rel="noopener">Read all our reviews on Google →</a></p>
+    </div>
+  </section>
   <section class="block" id="faq">
     <div class="wrap faq-grid">
       <div class="stack">
