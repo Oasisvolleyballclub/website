@@ -575,6 +575,13 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 @media (max-width:600px){.yg-col{padding:0 18px}.yg-col h3{font-size:2.8rem}}
 
 #joinKicker{display:none}
+
+/* Simple registration form */
+.yc-pick{margin:-4px 0 14px;color:var(--fg);padding:10px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.yc-form .check{margin-top:10px}
+.yc-form .check a{text-decoration:underline}
+.yc-form .yc-terms{margin:10px 0 0;font-size:.95rem}
+.yc-form #ycSubmit{margin-top:20px;min-width:200px}
 </style>
 </head>
 <body>
@@ -625,8 +632,8 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
     <div class="wrap">
       <h2 class="yg-title">Groups and times</h2>
       <div class="yg">
-        <div class="yg-col"><h3>U15</h3><p class="yg-yr">Year 7 to Year 9</p><p>Monday &amp; Wednesday<br>5:00 to 6:30 pm</p></div>
-        <div class="yg-col"><h3>U18</h3><p class="yg-yr">Year 10 to Year 13</p><p>Monday &amp; Wednesday<br>6:30 to 8:00 pm</p></div>
+        <div class="yg-col"><h3>U15</h3><p class="yg-yr">Ages 14 and under</p><p>Monday &amp; Wednesday<br>5:00 to 6:30 pm</p></div>
+        <div class="yg-col"><h3>U18</h3><p class="yg-yr">Ages 15 to 17</p><p>Monday &amp; Wednesday<br>6:30 to 8:00 pm</p></div>
       </div>
       <div class="yg-place">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
@@ -676,89 +683,54 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
     <div class="wrap yc-reg">
       <div class="sec-head">
         <h2>Register your child</h2>
-        <p class="lede">Fill in one form per child. Fields marked <span class="req">*</span> are required.</p>
+        <p class="lede">Takes about a minute. One form per child.</p>
       </div>
       <form class="yc-form form" id="ycForm" novalidate>
         <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="group" id="fGroup">
+        <input type="hidden" name="last_name" value="">
         <fieldset>
-          <legend>Player</legend>
+          <legend>Your child</legend>
+          <div class="field"><label for="f1">Full name</label><input id="f1" name="first_name" required autocomplete="off"></div>
           <div class="row2">
-            <div class="field"><label for="f1">First name <span class="req">*</span></label><input id="f1" name="first_name" required autocomplete="off"></div>
-            <div class="field"><label for="f2">Last name <span class="req">*</span></label><input id="f2" name="last_name" required autocomplete="off"></div>
+            <div class="field"><label for="f3">Date of birth</label><input id="f3" name="dob" type="date" required min="2008-01-01" max="2016-12-31"></div>
+            <div class="field"><label for="f5">School</label><input id="f5" name="school" required></div>
           </div>
-          <div class="row2">
-            <div class="field"><label for="f3">Date of birth <span class="req">*</span></label><input id="f3" name="dob" type="date" required min="2007-01-01" max="2016-12-31"></div>
-            <div class="field"><label for="f4">Gender <span class="req">*</span></label><select id="f4" name="gender" required><option value="">Choose</option><option>Girl</option><option>Boy</option></select></div>
-          </div>
-          <div class="row2">
-            <div class="field"><label for="f5">School <span class="req">*</span></label><input id="f5" name="school" required placeholder="Your child's school"></div>
-            <div class="field"><label for="f6">School year <span class="req">*</span></label><select id="f6" name="school_year" required><option value="">Choose</option><option>Year 7</option><option>Year 8</option><option>Year 9</option><option>Year 10</option><option>Year 11</option><option>Year 12</option><option>Year 13</option></select></div>
-          </div>
-          <div class="field"><label for="f7">Volleyball experience <span class="req">*</span></label>
-            <select id="f7" name="level" required><option value="">Choose</option><option>New to volleyball</option><option>Played a little (PE or ECA)</option><option>Plays on a school or club team</option></select></div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Group and plan</legend>
-          <div class="field"><span class="field-label"><b>Group</b> <span class="req">*</span></span>
+          <p class="yc-pick" id="ycGroup" hidden></p>
+          <div class="field"><span class="field-label"><b>How often?</b></span>
             <div class="choice">
-              <label><input type="radio" name="group" value="U15" required> <span><b>U15</b> · about Year 7 to Year 9 · 5:00–6:30 pm</span></label>
-              <label><input type="radio" name="group" value="U18"> <span><b>U18</b> · about Year 10 to Year 13 · 6:30–8:00 pm</span></label>
-            </div>
-            <p class="form-note">We've suggested a group from the school year. The coach may move players between groups.</p>
-          </div>
-          <div class="field"><span class="field-label"><b>Plan</b> <span class="req">*</span></span>
-            <div class="choice">
-              <label><input type="radio" name="plan" value="Twice a week" required checked> <span><b>Twice a week</b> · Monday and Wednesday · 24 sessions · <b>1,800 AED</b></span></label>
-              <label><input type="radio" name="plan" value="Once a week"> <span><b>Once a week</b> · 12 sessions · <b>1,200 AED</b></span></label>
+              <label><input type="radio" name="plan" value="Twice a week" checked> <span><b>Twice a week</b> · Monday and Wednesday · <b>1,800 AED</b> a term</span></label>
+              <label><input type="radio" name="plan" value="Once a week"> <span><b>Once a week</b> · <b>1,200 AED</b> a term</span></label>
             </div>
           </div>
-          <div class="field" id="dayWrap" hidden><label for="f8">Which day? <span class="req">*</span></label>
+          <div class="field" id="dayWrap" hidden><label for="f8">Which day?</label>
             <select id="f8" name="day"><option value="">Choose</option><option>Monday</option><option>Wednesday</option></select></div>
-          <p class="yc-total" id="ycTotal">Term fee: 1,800 AED</p>
+          <div class="field"><label for="m1">Anything the coach should know? <span class="muted">(optional)</span></label>
+            <input id="m1" name="medical" placeholder="Allergies, injuries or medical conditions"></div>
         </fieldset>
 
         <fieldset>
-          <legend>Parent or guardian</legend>
-          <div class="field"><label for="p1">Full name <span class="req">*</span></label><input id="p1" name="parent_name" required autocomplete="name"></div>
+          <legend>You</legend>
           <div class="row2">
-            <div class="field"><label for="p2">WhatsApp number <span class="req">*</span></label><input id="p2" name="parent_phone" type="tel" required autocomplete="tel" placeholder="+971 50 123 4567"></div>
-            <div class="field"><label for="p3">Email <span class="req">*</span></label><input id="p3" name="parent_email" type="email" required autocomplete="email"></div>
+            <div class="field"><label for="p1">Your name</label><input id="p1" name="parent_name" required autocomplete="name"></div>
+            <div class="field"><label for="p2">WhatsApp number</label><input id="p2" name="parent_phone" type="tel" required autocomplete="tel" placeholder="050 123 4567"></div>
           </div>
         </fieldset>
 
-        <fieldset>
-          <legend>Health and safety</legend>
-          <div class="field"><label for="m1">Medical conditions, allergies or injuries we should know about <span class="req">*</span></label>
-            <textarea id="m1" name="medical" required placeholder="Write &quot;None&quot; if there is nothing"></textarea></div>
-          <div class="row2">
-            <div class="field"><label for="e1">Emergency contact <span class="muted">(if different)</span></label><input id="e1" name="emergency_name"></div>
-            <div class="field"><label for="e2">Emergency phone</label><input id="e2" name="emergency_phone" type="tel"></div>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>Agreements</legend>
-          <div class="yc-terms"><b>Terms</b>
-            <ul>
-              <li>Each group starts once it has 8 players. We'll confirm your child's place on WhatsApp.</li>
-              <li>Once confirmed, the full term fee is paid upfront by Aani or bank transfer.</li>
-              <li>Session times will be adjusted during Ramadan.</li>
-              <li>The youth club is run by Oasis Volleyball Club. It is not a school ECA.</li>
-            </ul>
-          </div>
-          <label class="check"><input type="checkbox" name="terms" value="Yes" required> <span>I agree to the terms above. <span class="req">*</span></span></label>
-          <label class="check"><input type="checkbox" name="medical_consent" value="Yes" required> <span>I give permission for my child to take part in volleyball training and to receive first aid or emergency medical care if needed. <span class="req">*</span></span></label>
-          <div class="field"><span class="field-label"><b>Photos and videos</b> <span class="req">*</span></span>
-            <div class="choice">
-              <label><input type="radio" name="photo_consent" value="Yes" required> <span>Yes, my child may appear in club photos and videos on social media</span></label>
-              <label><input type="radio" name="photo_consent" value="No"> <span>No photos or videos of my child, please</span></label>
-            </div>
-          </div>
-        </fieldset>
+        <label class="check"><input type="checkbox" name="photo_consent" value="Yes"> <span>My child may appear in club photos and videos</span></label>
+        <label class="check"><input type="checkbox" name="terms" value="Yes" required> <span>I agree to the <a href="#ycTerms" id="ycTermsLink">terms</a> and give permission for my child to train and receive first aid if needed.</span></label>
+        <div class="yc-terms" id="ycTerms" hidden>
+          <ul>
+            <li>A group starts once it has 8 players. We'll confirm your child's place on WhatsApp.</li>
+            <li>Once confirmed, the term fee is paid upfront by Aani or bank transfer.</li>
+            <li>Session times change during Ramadan.</li>
+            <li>The youth club is run by Oasis Volleyball Club, not the school.</li>
+          </ul>
+        </div>
 
         <p class="err" id="ycErr" hidden>Please fill in the highlighted fields.</p>
-        <button class="btn yellow" type="submit" id="ycSubmit">Submit registration</button>
+        <button class="btn yellow" type="submit" id="ycSubmit">Register</button>
+        <p class="muted small" style="margin-top:10px">No payment now. We'll message you on WhatsApp first.</p>
       </form>
       <div class="yc-done" id="ycDone" hidden tabindex="-1">
         <h3>Thank you! Your registration has been received.</h3>
@@ -1324,26 +1296,24 @@ applyLang();
 (function(){
 var URL_ = "https://volleyball-signup.vercel.app/api/youth-register";
 var f=document.getElementById('ycForm'); if(!f) return;
-var yr=f.school_year, total=document.getElementById('ycTotal'), dayWrap=document.getElementById('dayWrap');
-function plan(){var p=f.querySelector('input[name=plan]:checked');return p?p.value:'';}
+var yr=f.dob, dayWrap=document.getElementById('dayWrap'), gp=document.getElementById('ycGroup');
+function plan(){var p=f.querySelector('input[name=plan]:checked');return p?p.value:'Twice a week';}
+function age(){if(!yr.value)return null;var b=new Date(yr.value+'T00:00:00'),t=new Date('2027-01-04T00:00:00');var a=t.getFullYear()-b.getFullYear();if(t<new Date(t.getFullYear(),b.getMonth(),b.getDate()))a--;return a;}
+function group(){var a=age();return a===null||isNaN(a)?'':(a<15?'U15':'U18');}
 function sync(){var once=plan()==='Once a week';dayWrap.hidden=!once;f.day.required=once;
-  total.textContent='Term fee: '+(once?'1,200':'1,800')+' AED';}
-f.addEventListener('change',function(e){
-  if(e.target===yr && yr.value){var n=parseInt(yr.value.replace(/\D/g,''),10);
-    var g=f.querySelector('input[name=group][value='+(n<=9?'U15':'U18')+']'); if(g) g.checked=true;}
-  if(e.target.name==='plan') sync();
-  if(e.target.closest('.invalid')) e.target.closest('.invalid').classList.remove('invalid');
-});
+  var g=group();f.group.value=g;gp.hidden=!g;
+  if(g)gp.innerHTML=(age()>=18?'This club is for players under 18. Please <a href="https://wa.me/971501986469">message us</a> and we\'ll help.':'Group: <b>'+g+'</b> · Monday &amp; Wednesday, '+(g==='U15'?'5:00 to 6:30 pm':'6:30 to 8:00 pm')+'<br><span class="muted small">Based on age. The coach may move your child to the other group to suit their level.</span>');}
+f.addEventListener('change',function(e){sync();if(e.target.closest('.invalid'))e.target.closest('.invalid').classList.remove('invalid');});
+document.getElementById('ycTermsLink').addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('ycTerms');t.hidden=!t.hidden;});
 sync();
 function bad(el){var w=el.closest('.field')||el.closest('.check')||el;w.classList.add('invalid');return w;}
 f.addEventListener('submit',function(e){
-  e.preventDefault();
+  e.preventDefault();sync();
   Array.prototype.forEach.call(f.querySelectorAll('.invalid'),function(x){x.classList.remove('invalid');});
   var first=null;
   Array.prototype.forEach.call(f.elements,function(el){
     if(!el.required||el.disabled) return;
-    var ok = el.type==='radio' ? !!f.querySelector('input[name="'+el.name+'"]:checked')
-           : el.type==='checkbox' ? el.checked : el.checkValidity() && el.value.trim()!=='';
+    var ok = el.type==='checkbox' ? el.checked : el.value.trim()!=='';
     if(!ok){var w=bad(el); if(!first) first=w;}
   });
   var err=document.getElementById('ycErr');
@@ -1352,25 +1322,22 @@ f.addEventListener('submit',function(e){
   var btn=document.getElementById('ycSubmit');btn.disabled=true;btn.textContent='Sending…';
   var fd=new FormData(f), data=new URLSearchParams();
   fd.forEach(function(v,k){data.append(k,v);});
-  var name=fd.get('first_name')+' '+fd.get('last_name');
+  if(!fd.get('photo_consent')) data.append('photo_consent','No');
+  data.append('medical_consent','Yes');
   var fee=plan()==='Once a week'?'1,200':'1,800';
-  var summary=name+' · '+fd.get('group')+' · '+plan()+(plan()==='Once a week'?' ('+fd.get('day')+')':'')+' · '+fee+' AED for the term.';
+  var summary=fd.get('first_name')+' · '+fd.get('group')+' · '+plan()+(plan()==='Once a week'?' ('+fd.get('day')+')':'')+' · '+fee+' AED for the term.';
   function done(){f.hidden=true;var d=document.getElementById('ycDone');document.getElementById('ycDoneText').textContent=summary;d.hidden=false;d.focus();d.scrollIntoView({behavior:'smooth',block:'start'});}
   function fallback(){
-    var msg='Youth club registration (Term 2)\n'+summary+'\nDOB: '+fd.get('dob')+' · '+fd.get('gender')+' · '+fd.get('school_year')+', '+fd.get('school')+
-      '\nLevel: '+fd.get('level')+'\nParent: '+fd.get('parent_name')+' · '+fd.get('parent_phone')+' · '+fd.get('parent_email')+
-      '\nMedical: '+fd.get('medical')+'\nEmergency: '+(fd.get('emergency_name')||'-')+' '+(fd.get('emergency_phone')||'')+
-      '\nPhotos: '+fd.get('photo_consent')+' · Terms agreed: Yes';
+    var msg='Youth club registration (Term 2)\n'+summary+'\nDOB: '+fd.get('dob')+' · '+fd.get('school')+
+      '\nParent: '+fd.get('parent_name')+' · '+fd.get('parent_phone')+'\nNotes: '+(fd.get('medical')||'-')+
+      '\nPhotos: '+(fd.get('photo_consent')?'Yes':'No')+' · Terms agreed: Yes';
     window.open('https://wa.me/971501986469?text='+encodeURIComponent(msg),'_blank');done();}
-  if(!URL_){fallback();return;}
   fetch(URL_,{method:'POST',body:data}).then(function(r){return r.json();}).then(function(d){if(d&&d.ok)done();else throw new Error('not saved');})
-    .catch(function(){btn.disabled=false;btn.textContent='Submit registration';fallback();});
+    .catch(function(){btn.disabled=false;btn.textContent='Register';fallback();});
 });
 document.getElementById('ycAnother').addEventListener('click',function(){
-  ['first_name','last_name','dob','school_year','medical'].forEach(function(n){f[n].value='';});
-  f.gender.value='';f.level.value='';
-  Array.prototype.forEach.call(f.querySelectorAll('input[name=group],input[name=photo_consent]'),function(r){r.checked=false;});
-  var b=document.getElementById('ycSubmit');b.disabled=false;b.textContent='Submit registration';
+  ['first_name','dob','medical'].forEach(function(n){f[n].value='';});
+  var b=document.getElementById('ycSubmit');b.disabled=false;b.textContent='Register';sync();
   document.getElementById('ycDone').hidden=true;f.hidden=false;});
 })();
 </script>
