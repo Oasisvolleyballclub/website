@@ -582,6 +582,11 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 .yc-form .check a{text-decoration:underline}
 .yc-form .yc-terms{margin:10px 0 0;font-size:.95rem}
 .yc-form #ycSubmit{margin-top:20px;min-width:200px}
+
+/* Offers */
+.yc-offers{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;max-width:760px}
+.yc-offers li{padding-left:16px;border-left:3px solid var(--ball);line-height:1.5}
+.yc-eb{margin:-6px 0 14px}
 </style>
 </head>
 <body>
@@ -653,14 +658,18 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
         <p class="lede">One payment for the whole term. Twice a week is the best value.</p>
       </div>
       <div class="yc-prices">
-        <div class="yc-price best"><span class="tag">Best value</span><h3>Twice a week</h3><p class="amt">1,800 <small>AED / term</small></p><p class="muted">Monday and Wednesday · 24 sessions · 75 AED a session</p></div>
+        <div class="yc-price best"><h3>Twice a week</h3><p class="amt">1,800 <small>AED / term</small></p><p class="muted">Monday and Wednesday · 24 sessions · 75 AED a session</p></div>
         <div class="yc-price"><h3>Once a week</h3><p class="amt">1,200 <small>AED / term</small></p><p class="muted">Monday or Wednesday · 12 sessions · 100 AED a session</p></div>
       </div>
+      <ul class="yc-offers">
+        <li><b>Early bird:</b> register by 20 December and save 150 AED on twice a week (1,650 AED) or 100 AED on once a week (1,100 AED).</li>
+        <li><b>Brothers and sisters:</b> 10% off for each extra child.</li>
+      </ul>
       <div class="cards" style="margin-top:28px">
         <article class="card">
           <h3>How it works</h3>
           <ol class="yc-steps">
-            <li>Register below. It takes about 3 minutes.</li>
+            <li>Register below. It takes about a minute.</li>
             <li>We confirm your child's place on WhatsApp once their group has 8 players.</li>
             <li>Pay the full term fee by Aani or bank transfer.</li>
             <li>Training starts from 4 January 2027.</li>
@@ -703,6 +712,7 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
               <label><input type="radio" name="plan" value="Once a week"> <span><b>Once a week</b> · <b>1,200 AED</b> a term</span></label>
             </div>
           </div>
+          <p class="muted small yc-eb" id="ycEb">Early bird until 20 December: 1,650 AED twice a week, 1,100 AED once a week. Brothers and sisters get 10% off.</p>
           <div class="field" id="dayWrap" hidden><label for="f8">Which day?</label>
             <select id="f8" name="day"><option value="">Choose</option><option>Monday</option><option>Wednesday</option></select></div>
           <div class="field"><label for="m1">Anything the coach should know? <span class="muted">(optional)</span></label>
@@ -1306,6 +1316,7 @@ function sync(){var once=plan()==='Once a week';dayWrap.hidden=!once;f.day.requi
 f.addEventListener('change',function(e){sync();if(e.target.closest('.invalid'))e.target.closest('.invalid').classList.remove('invalid');});
 document.getElementById('ycTermsLink').addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('ycTerms');t.hidden=!t.hidden;});
 sync();
+if(new Date()>=new Date('2026-12-21T00:00:00+04:00')){var e1=document.getElementById('ycEb');if(e1)e1.textContent='Brothers and sisters get 10% off.';}
 function bad(el){var w=el.closest('.field')||el.closest('.check')||el;w.classList.add('invalid');return w;}
 f.addEventListener('submit',function(e){
   e.preventDefault();sync();
@@ -1324,8 +1335,9 @@ f.addEventListener('submit',function(e){
   fd.forEach(function(v,k){data.append(k,v);});
   if(!fd.get('photo_consent')) data.append('photo_consent','No');
   data.append('medical_consent','Yes');
-  var fee=plan()==='Once a week'?'1,200':'1,800';
-  var summary=fd.get('first_name')+' · '+fd.get('group')+' · '+plan()+(plan()==='Once a week'?' ('+fd.get('day')+')':'')+' · '+fee+' AED for the term.';
+  var eb=new Date()<new Date('2026-12-21T00:00:00+04:00');
+  var fee=plan()==='Once a week'?(eb?'1,100':'1,200'):(eb?'1,650':'1,800');
+  var summary=fd.get('first_name')+' · '+fd.get('group')+' · '+plan()+(plan()==='Once a week'?' ('+fd.get('day')+')':'')+' · '+fee+' AED for the term'+(eb?' (early bird)':'')+'.';
   function done(){f.hidden=true;var d=document.getElementById('ycDone');document.getElementById('ycDoneText').textContent=summary;d.hidden=false;d.focus();d.scrollIntoView({behavior:'smooth',block:'start'});}
   function fallback(){
     var msg='Youth club registration (Term 2)\n'+summary+'\nDOB: '+fd.get('dob')+' · '+fd.get('school')+
