@@ -626,6 +626,15 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 .rev figcaption{color:var(--muted);font-weight:600;margin-top:auto}
 .rev-more{margin-top:28px}
 @media (max-width:900px){.rev-grid{grid-template-columns:1fr}.rev,.rev:first-child{padding:22px 0;border-left:none;border-top:1px solid var(--line)}.rev:first-child{border-top:none;padding-top:0}}
+
+/* Partner logos */
+.partner-box{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.partner-box p{margin:0 0 16px}
+.partner-row{display:flex;align-items:center;gap:44px;flex-wrap:wrap}
+.partner-row img{display:block;width:auto;object-fit:contain}
+.p-gen{height:52px}.p-bold{height:62px}.p-os{height:82px}
+@media (prefers-color-scheme:dark){.p-gen{filter:invert(1)}}
+@media (max-width:600px){.partner-row{gap:28px}.p-gen{height:32px}.p-bold{height:40px}.p-os{height:54px}}
 </style>
 </head>
 <body>
@@ -685,7 +694,14 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
           <div class="coach-av"><img src="coach_zana_face.jpg" alt="Coach Zana of Oasis Volleyball Club" width="360" height="360" loading="lazy"><div><b>Coach Zana</b><span>Head coach</span></div></div>
           <div class="coach-av"><img src="coach_farhud_face.jpg" alt="Coach Farhud of Oasis Volleyball Club" width="360" height="360" loading="lazy"><div><b>Coach Farhud</b><span>Coach</span></div></div>
         </div>
-        <p class="muted" style="margin-top:10px">Thank you to our partners GoodEats Nutrition, BOLD Hydration and Organic Shop.</p>
+        <div class="partner-box">
+          <p class="muted">Our partners</p>
+          <div class="partner-row">
+            <img src="partner-goodeats.png" alt="GoodEats Nutrition" class="p-gen" loading="lazy">
+            <img src="partner-bold.png" alt="BOLD Hydration" class="p-bold" loading="lazy">
+            <img src="partner-organic-shop.png" alt="Organic Shop" class="p-os" loading="lazy">
+          </div>
+        </div>
       </div>
     </div>
   </section>
