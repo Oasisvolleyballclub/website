@@ -511,6 +511,16 @@ section h2,.sec-head h2,.cta-band h2{font-size:clamp(1.75rem,3.2vw,2.4rem)!impor
 .btn .wa-ico{margin-right:.45em}
 .btn:has(.wa-ico){display:inline-flex;align-items:center}
 </style>
+<!-- Meta Pixel: set OVC_PIXEL_ID to turn it on -->
+<script>
+window.OVC_PIXEL_ID='';
+(function(){var id=window.OVC_PIXEL_ID;if(!id)return;
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',id);fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a)fbq('track','Contact');});
+})();
+window.ovcTrack=function(ev,data){try{if(window.fbq)fbq('track',ev,data||{});}catch(e){}};
+</script>
 </head>
 <body>
 
